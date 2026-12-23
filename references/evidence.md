@@ -8,7 +8,7 @@ For engine-specific guidance and branch listings (M11), consult the selected [Go
 
 - **Health information, M6–M9.** [MedlinePlus](https://medlineplus.gov/evaluatinghealthinformation.html) offers checks for ownership, funding, quality and privacy. The [NHS content policy](https://www.nhs.uk/our-policies/content-policy/) illustrates a clinical approval process on that service. Use topic-specific clinical guidance for the truth of a claim. Another publisher can have a different review process.
 - **Accessibility, C10 and C14.** Use [WCAG 2.2](https://www.w3.org/TR/WCAG22/) 1.4.10, 2.1.1, 2.4.7 and 3.3.1–2. For covered commitments, transactions and data actions, [3.3.4](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html) allows alternatives such as reversal, validation with correction, or review and correction before confirmation. A sampled check cannot establish full conformance or legal applicability.
-- For service-specific evidence see the [sector examples](sectors.md) and [Russian authorities](russia.md). Preserve the distinction between legislation, regulator interpretation, applicable service terms and proposed safeguards.
+- For service-specific evidence use the sources in the relevant module and [Russian authorities](russia.md) where applicable. Preserve the distinction between legislation, regulator interpretation, applicable service terms and proposed safeguards.
 
 ## Research coverage
 

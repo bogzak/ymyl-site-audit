@@ -19,8 +19,8 @@ A private service screens applicants for two regional programs. Its output is pr
 
 | Object | Requirement and basis | Acceptance test | Priority and owner |
 |---|---|---|---|
-| Results screen | Identify the operator and decision-making agency. Show the official application route. Project practice L2 | Use one verified test case per region. The correct agency and destination appear before any paid offer. The checker never describes its estimate as an award. | High, product owner |
-| Rules | Use a dated version of each agency's eligibility criteria. Store the applicable period with the result. Project practice C5 and L2 | For the same household, switch region and verify the corresponding rule and official route. Omit an essential input. The output explains what is missing and makes no definitive determination. | High, rules editor and engineer |
+| Results screen | Identify the operator and decision-making agency. Show the official application route. Project practice G1 and G3 | Use one verified test case per region. The correct agency and destination appear before any paid offer. The checker never describes its estimate as an award. | High, product owner |
+| Rules | Use a dated version of each agency's eligibility criteria. Store the applicable period with the result. Project practice C5 and G2–G3 | For the same household, switch region and verify the corresponding rule and official route. Omit an essential input. The output explains what is missing and makes no definitive determination. | High, rules editor and engineer |
 
 ## A clinic with a patient community
 
@@ -33,3 +33,33 @@ A provider has two Russian-language mortgage pages. One serves Moscow and the ot
 Use English for the report and Russian for copy changes. For search guidance, use [Google](../references/google.md) and [Yandex](../references/yandex.md) for Moscow and Google for Berlin. State these defaults. If the team targets only Yandex, use that target for both pages. For each offer identify the real lender and applicable market before evaluating disclosures.
 
 Both pages say “Заявка одобрена” immediately after a calculator estimates eligibility. Suggest **“Предварительная оценка. Решение принимает кредитор после подачи заявки.”** Verify the final screen, any email and the next step. A calculator result cannot demonstrate lender approval.
+
+## A legal filing service
+
+**Request.** “The portal says my appeal is filed. The only record is a receipt from the firm. Audit the status message.”
+
+**J2–J3, J7.** Establish the governing procedure and whether receipt by this firm has any filing effect. Agency or court receipt remains unverified. If a redacted log shows transmission has yet to start and official delivery is required, the message fails. Show the actual stage and verified next step. Retest rejection and resubmission before the cutoff.
+
+## A rental deposit
+
+**Request.** “The lease names one payee and the listing directs the deposit to another. What should the site change?”
+
+**H2, H4.** Flag the contradiction before payment. Request the current mandate for this property and authority to receive this payment. The mismatch alone cannot establish fraud. Verify one consistent, independently confirmed recipient across the agreement and payment instructions. Retest a second listing after an agent change.
+
+## Training sold with work
+
+**Request.** “The vacancy promises 4,000 a month. The agreement says 3,000 with a possible bonus of up to 1,000. Applying requires buying a course.”
+
+**E2–E3, E6–E7.** Recalculate without a bonus. A guaranteed 4,000 is unsupported. State the base and conditional bonus separately. Verify whether there is an actual job, who receives the training payment and what completion entitles the applicant to. For placement through Google's jobs feature check [its specific rules](../references/google.md). Avoid extrapolating a feature condition to all search results.
+
+## Election coverage
+
+**Request.** “The official feed shows all precincts reporting. Our headline says the result is certified. The bulletin still says preliminary.”
+
+**P4, P8.** Verify the contest and timestamp. Under this bulletin the finality claim fails even if the numbers match. Label the preliminary result and check summaries, notifications and graphics. Before restoring the claim request evidence of the official step for this jurisdiction.
+
+## Canceling financed care
+
+**Request.** “The clinic lets patients cancel appointments. The bank provides financing. Does a cancellation receipt prove the patient's balance is zero?”
+
+**M3, F14.** A verified receipt can establish the clinic's cancellation. Request the bank's settlement terms and a redacted or synthetic case showing the refund, outstanding balance and scheduled debits. Leave loan closure unverified until the bank's evidence supports it.

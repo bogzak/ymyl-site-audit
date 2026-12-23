@@ -21,7 +21,20 @@ An application promises a family a benefit. The result screen says “approved,�
 | What needs fixing first? | Findings scoped to the inspected pages, screens or documents, with passes and evidence gaps |
 | What can we claim about search? | Separate explanations for publisher guidance, rater criteria, service participation and uncertainty about rankings |
 
-**15 shared checks** cover responsibility, external reputation, sourcing, incentives, current information, tools, forms, privacy, accessibility and recovery. The **12 medical checks** address everything from practitioner profiles to patient communities and clinical calculators. **15 other checks** cover money, rights, public services, news, elections and safety. Choose the applicable tests and adapt them to the decision. There is no aggregate score.
+Choose from **95 checks**. Start with the relevant items among [15 shared checks](references/requirements.md) covering responsibility, reputation, evidence, incentives, privacy, accessibility and recovery. Add the modules for the decisions a visitor can make. There is no aggregate score.
+
+| Sector | Checks | Example question |
+|---|---:|---|
+| [Medicine and health](references/medicine.md) | 12 | Does the appointment keep the chosen practitioner and branch? |
+| [Finance and insurance](references/finance.md) | 15 | If treatment is canceled, what happens to the outstanding loan? |
+| [Law and immigration](references/legal.md) | 10 | Does the filing deadline run from issue, service or another event? |
+| [Real estate and housing](references/real-estate.md) | 8 | Can the named recipient collect this deposit? |
+| [Employment and education](references/employment-education.md) | 8 | Which institution awards the promised qualification? |
+| [Public services and benefits](references/government.md) | 9 | Did the agency receive the application or only the intermediary? |
+| [News, elections and society](references/news-society.md) | 9 | Is this a projection, a preliminary count or an official result? |
+| [Physical and online safety](references/safety.md) | 9 | Can someone report a lost phone without first approving on that phone? |
+
+A clinic offering credit needs the relevant medical and finance checks. A patient story without a financing offer can use the medical module alone. See [other fields and earlier check IDs](references/sectors.md) for unusual cases and older reports.
 
 ## Language, market and search engines
 
@@ -40,6 +53,8 @@ The report follows the language of your request by default. Proposed replacement
 - “Audit our comparison site. The teaser says 12 payments of 100. The checkout requires a separate fee of 40. We have no access to the lender's system.”
 - “Write acceptance criteria for a clinic with two locations, a callback form and remote consultations. Separate each function and indicate which checks require evidence from the owner.”
 - “Our election archive ranks for current registration queries. Which parts should stay historical and where could a voter take a wrong turn?”
+- “Review this rental listing. The contract names a different deposit recipient. What evidence would resolve the mismatch?”
+- “Проверь, подтверждают ли результаты опроса обещание школы о трудоустройстве выпускников.”
 - “Разбери макеты сайта страховой компании. Покажи, что проверено по экрану, а где нужны договор и данные страховщика.”
 
 See [English examples](examples/english.md) and [Russian examples](examples/russian.md).
@@ -89,12 +104,9 @@ The review searched 605 guidance documents, 2,929 patent publications and 418 di
 | File | Purpose |
 |---|---|
 | [SKILL.md](SKILL.md) | Scope, evidence rules, priorities and output |
-| [Shared requirements](references/requirements.md) | Common checks for claims and actions |
-| [Medicine and health](references/medicine.md) | Care, clinical content, health products and referral services |
-| [Other sectors](references/sectors.md) | Finance, law, civic information, safety and a method for unfamiliar fields |
 | [Russian sources](references/russia.md) | Laws, activity-specific conditions and registers for Russia |
-| [Google](references/google.md) | YMYL, E-E-A-T, evaluator criteria, public search and Business Profile |
-| [Yandex](references/yandex.md) | Expertise, deceptive practices, offers from banks and doctors, branch profiles |
+| [Google](references/google.md) | YMYL, E-E-A-T, evaluator criteria, public search and Business Profile, jobs, courses and news |
+| [Yandex](references/yandex.md) | Expertise, deceptive practices, offers from banks, doctors, property sites, job boards and online courses |
 | [Research sources](references/evidence.md) | Professional guidance, accessibility, examples from patents and limits on inference |
 
 Use qualified review for consequential professional decisions. A sample audit cannot certify compliance or predict a search penalty.

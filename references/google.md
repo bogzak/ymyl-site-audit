@@ -23,6 +23,19 @@ Use this module for Google organic search. Check Business Profile only when list
 
 The cited rater edition is dated **10 December 2026**. Google describes evaluator feedback as a way to evaluate search quality. Individual ratings do not directly set results. When the [Russian translation](https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ru#about-main-content) appears to require professional authors for all content, check the English wording on specialized expertise and the examples in §3.4.1.
 
+## Sector-specific evidence
+
+Apply the feature conditions below only if the feature is in scope. Check current availability, language and participation separately. Eligibility cannot establish actual display, authority to practice or ranking effects.
+
+| Decision | Source and test |
+|---|---|
+| Credit reports, F15 | Compare the rater examples on [p. 52](https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf#page=52) and [p. 81](https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf#page=81). Verify the promised source, actual service, authority and data recipient. The subject can be equally consequential on pages of very different quality. |
+| Work, E1–E4 | For [JobPosting](https://developers.google.com/search/docs/appearance/structured-data/job-posting), match markup to a single genuine opening, visible terms, location restrictions and a way to apply. Check payment requirements and résumé collection without hiring. For a closed role check the documented alternatives of a past validThrough, removal of the markup or removal of the page with 404 or 410. A clearly labeled archive can remain without active job markup. |
+| Courses, E5–E7 | The [Course list](https://developers.google.com/search/docs/appearance/structured-data/course) documentation describes an English-language result. Match provider, course name, description and list entries. Verify the credential separately with the competent body. |
+| Civic participation, P1 | The [rater FAQ, §11, p. 93](https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf#page=93) distinguishes sharing a voting experience from giving wrong procedural information that might prevent someone else from voting. Review each claim in the same post separately. |
+| News, P2, P8–P9 | For [Google News surfaces](https://support.google.com/news/publisher-center/answer/6204050?hl=en), check transparency around dates, bylines, authors, publisher, ownership, sponsorship and contact information. Separate eligibility from editorial verification. |
+| Emergencies and deception, S1, S3–S5 | Google describes [crisis information systems](https://developers.google.com/search/docs/ranking/ranking-systems-guide) and [social engineering](https://developers.google.com/search/docs/monitor-debug/security/social-engineering). Verify local advice and deceptive prompts, including embedded ads. A page review cannot establish selection for an alert or an active browser warning. |
+
 ## Listings and handoffs
 
 For M11, check [Google Business Profile guidance for individual practitioners](https://support.google.com/business/answer/3038177?hl=en) for contactability and location eligibility. Compare the displayed address, office hours and destination with one actual service at that location. Record a wrong address in the listing separately from an incorrect form default.

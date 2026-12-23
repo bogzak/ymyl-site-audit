@@ -1,14 +1,16 @@
 ---
 name: ymyl-site-audit
 license: MIT
-description: Audit YMYL sites or write requirements for clinics, loans, legal and public services. Check high-stakes claims for Google E-E-A-T or Yandex. Trust audits, clinic briefs, doctor profiles and booking. Skip personal advice, technical SEO and copywriting alone.
+description: Audit YMYL sites or write requirements for clinics, loans, insurance, legal aid, benefits, rentals, jobs, education, elections, news and safety. Check trust and claims for Google E-E-A-T or Yandex. Skip personal advice, technical SEO and copy alone.
 ---
 
 # YMYL Site Audit
 
 Start with the decision a visitor could make. Identify who could be harmed, how and where the website can prevent it. Return a scoped audit, a set of acceptance tests for a new site, or a classification if that is all the user asks for.
 
-Use this skill for decisions that affect visitors, even when the request never mentions YMYL. Examples include reviewing a doctor's profile, checking who collects a loan application or specifying requirements for a benefits calculator. In a combined SEO audit, handle the trust, evidence and user journey questions here. Keep general copy editing and technical troubleshooting separate. Do not turn a personal request for professional advice into a website audit.
+Before drafting even a short audit or brief, open the [shared requirements](references/requirements.md) and the matching sector files from **Select the checks** below. Use the applicable tests to decide what the supplied evidence can establish. For classification alone, assess the risk and stop.
+
+Use this skill even when the request never mentions YMYL. Examples include reviewing a doctor's profile and booking, checking the total on an installment offer or specifying a benefits calculator. In a combined SEO audit, handle the trust, evidence and user journey questions here. Keep general copy editing and technical troubleshooting separate. Do not turn a personal request for professional advice into a website audit.
 
 ## Decide what is at stake
 
@@ -33,10 +35,21 @@ A Russian request about a UK site can call for a Russian report and English edit
 
 ## Select the checks
 
-Use the [shared requirements](references/requirements.md) for each relevant function. Combine the applicable modules on mixed sites. A hospital offering installment credit needs both clinical and credit checks.
+Read only the sector files relevant to the decisions in scope. Select individual checks by function. Use the rows as project practice unless a specific source establishes a duty. Each independent claim or action needs its own evidence.
 
-- **Medicine and health** have a dedicated [medical module](references/medicine.md) for clinics, practitioners, booking, telehealth, mental health, tests, pharmacies, products, publications, patient communities, tools and directories.
-- For **money, rights, public services, news, elections, physical or online safety and other consequential decisions**, choose the matching rows in [sector checks](references/sectors.md). Use the extension procedure there for an unfamiliar field.
+| Decision or function | Read |
+|---|---|
+| Choose care, evaluate health advice or products, book a doctor, use a test or discuss treatment | [Medicine and health](references/medicine.md) |
+| Borrow, invest, insure, pay, donate, calculate tax or plan retirement | [Finance](references/finance.md) |
+| Assert a right, meet a legal deadline, choose representation or check immigration rules | [Legal information and services](references/legal.md) |
+| Rent, buy, reserve or retain a home, pay a deposit or assess a developer | [Housing and real estate](references/real-estate.md) |
+| Apply for work, check pay, enroll for a qualification or rely on placement figures | [Employment and education](references/employment-education.md) |
+| Use an official service, estimate a benefit, submit or challenge an application | [Government and benefits](references/government.md) |
+| Vote, act on a report, interpret a public statistic or assess a claim affecting a group | [News, elections and society](references/news-society.md) |
+| Act on a warning or recall, avoid fraud, recover access or report harm | [Physical and online safety](references/safety.md) |
+
+Combine modules when a second decision changes the risk. For treatment on credit check the actual care, then the financing and what happens to the debt if care is canceled. Report a shared issue once and name both consequences. A passing mention of money, law or health does not activate a whole module. For an unfamiliar decision or a report using older check IDs see [additional fields and earlier reports](references/sectors.md).
+
 - For **Russia**, use [Russian sources and registers](references/russia.md) where applicable. Elsewhere locate the competent authority for the specific service and territory. Give conditional requirements if the decisive facts are missing.
 - For search recommendations, use the [Google](references/google.md) and/or [Yandex](references/yandex.md) modules for the selected engines only. For a comparison describe the shared issue once, then give each engine's basis and limits separately. Omit other engines' terminology, sources and service conditions in a single-engine report.
 - For professional guidance, accessibility, patent examples and research limitations, see [evidence and limits](references/evidence.md).

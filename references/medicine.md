@@ -1,6 +1,6 @@
 # Medicine and health
 
-Apply this module wherever a claim or action can affect physical or mental health, including wellness, supplements, sports, social media and general marketplaces. Select by function alongside the [shared requirements](requirements.md). A clinic may simultaneously run a publication, a booking system and a shop. For financing or insurance also see [sector checks](sectors.md).
+Apply this module wherever a claim or action can affect physical or mental health, including wellness, supplements, sports, social media and general marketplaces. Select by function alongside the [shared requirements](requirements.md). A clinic may simultaneously run a publication, a booking system and a shop. For financing or insurance also see [finance](finance.md).
 
 These are practical acceptance tests. Check [professional guidance](evidence.md), relevant [Google](google.md) or [Yandex](yandex.md) service conditions and local law separately, including [Russian rules](russia.md) where applicable. Keep clinical validity, public presentation, credentials, actual service delivery and search visibility as separate findings.
 
