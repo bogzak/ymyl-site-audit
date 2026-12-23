@@ -1,0 +1,4 @@
+interface:
+  display_name: "YMYL Site Audit"
+  short_description: "Audit high-stakes pages or write testable requirements"
+  default_prompt: "Use $ymyl-site-audit to review the decisions visitors make on this site and give evidence, priorities and acceptance tests."
