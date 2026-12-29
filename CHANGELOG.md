@@ -6,7 +6,7 @@
 - Translate the remaining prompts, verdict labels and source terminology. Give English names for Russian registers and transliterate legal references.
 - Retain the 95 checks, eight sector modules, source links and original research dates.
 
-## [1.1.0](https://github.com/bogzak/ymyl-site-audit/releases/tag/v1.1.0) — 2026-12-23
+## 1.1.0 — 2026-12-23
 
 - Select from 15 shared checks and eight sector modules, including 12 dedicated medical checks. The seven other modules expand from 15 to 68 checks.
 - Combine relevant tests across providers, including cancellation of a financed service. Use the [mapping](references/sectors.md) when revisiting a 1.0 report.
@@ -14,7 +14,7 @@
 - Check feature-specific Google and Yandex guidance, Russian authorities and register limits where applicable.
 - Add English and Russian cases and broaden the automatic selection description.
 
-## [1.0.0](https://github.com/bogzak/ymyl-site-audit/releases/tag/v1.0.0) — 2026-12-23
+## 1.0.0 — 2026-12-23
 
 - Classify each decision by its potential for harm and distinguish a risky topic from a confirmed defect.
 - Write testable requirements or audit supplied evidence with separate verdicts, priorities and retests.
