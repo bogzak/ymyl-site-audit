@@ -10,6 +10,8 @@ npx skills add bogzak/ymyl-site-audit
 
 [Download ZIP](https://github.com/bogzak/ymyl-site-audit/releases/latest/download/ymyl-site-audit.zip) · [Single Markdown file](https://github.com/bogzak/ymyl-site-audit/releases/latest/download/ymyl-site-audit.md) · [Installation](#install-and-use) · [Automatic activation](#automatic-activation) · [Examples](#try-it) · [Sources](#research-and-package)
 
+[Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
+
 An application promises a family a benefit. The result screen says “approved,” yet the operator only estimates eligibility. The first fix is to explain what the result means and show the actual application route. A better author biography would leave the family facing the same risk.
 
 ## What you get
