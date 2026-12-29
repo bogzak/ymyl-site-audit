@@ -1,0 +1,17 @@
+# Public services, benefits and official procedures
+
+Apply to agency sites, private guides, intermediaries and tools that affect access to public services. Establish the responsible authority and location for each program. Check eligibility, submission, award and payment as separate stages. For election information use [civic checks](news-society.md).
+
+| Check | Evidence | Acceptance test |
+|---|---|---|
+| G1. Official route and operator | Issuing authority's service directory. Example [US benefits finder](https://www.usa.gov/benefit-finder) | Starting on a deep link, identify the operator, responsible agency, territory and official route. Verify any agency affiliation or delegation. Try a neighboring region or similarly named program. |
+| G2. Eligibility | Current program rules, definitions, exceptions and period | With approved synthetic cases, compare an eligible household and a near miss. Vary a decisive input such as residence, age, assets or assessment period. Verify how exceptions are handled. |
+| G3. Calculator and estimate | Authority examples and dated calculation method. See [UK benefits calculators](https://www.gov.uk/benefits-calculators) | Compare amount, currency, payment frequency, start date, duration and caps. Check missing or contradictory information and an unsupported case. An estimate must leave the decision with the agency. |
+| G4. Documents and channels | Agency instructions by applicant type | Check required and optional records, originals, accepted formats, representative authority, channels and applicable deadlines. Test a visitor without the default digital ID. Verify any claimed offline alternative. |
+| G5. Fees and assistance | Official fee schedule, waivers and intermediary terms | Compare direct application with assisted submission before any charge. Identify optional services, payee, recurring fees, refund conditions and what assistance actually delivers. Record accessible official alternatives where available. |
+| G6. Receipt and progress | Agency confirmation, redacted status history or test environment | Compare saved draft, receipt by agent, agency reference, request for information and final decision. Test an interrupted upload or duplicate attempt. At each stage make the next step and responsible party clear. |
+| G7. Access and service outages | Current agency directory, service hours and contingency notice | Test keyboard and small-screen access, language variants and an unavailable appointment or portal. Verify the alternative with the competent authority. Avoid inferring deadline extensions from an outage. |
+| G8. Renewal and changed circumstances | Award notice, reporting rules and applicable date | Change household, residence or period. Compare renewal, reassessment, interruption and repayment claims. Verify an old link still identifies the relevant period and the current route. |
+| G9. Negative decision or error | Authority's correction and review procedure. Example [US Social Security appeals](https://www.ssa.gov/apply/appeal-decision-we-made) | Match the decision type, competent body, evidence, start event, deadline and receipt. Separate correction, service complaint and formal challenge. Add [legal checks](legal.md) for procedural claims. |
+
+**Worked test.** A paid helper sends a receipt after collecting documents. The customer dashboard says “Application accepted by the agency.” If only the helper's receipt is available, agency receipt is unverified. If a redacted log shows transmission has yet to start, the label contradicts that record.
